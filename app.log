@@ -1,0 +1,189 @@
+2025-11-23 05:33:53,142 INFO [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-23 05:33:53,142 INFO [33mPress CTRL+C to quit[0m
+2025-11-23 05:33:53,142 INFO  * Restarting with stat
+2025-11-23 05:33:53,269 WARNING  * Debugger is active!
+2025-11-23 05:33:53,276 INFO  * Debugger PIN: 377-218-174
+2025-11-23 05:34:52,230 INFO Request received on /leak endpoint
+2025-11-23 05:34:52,239 WARNING Memory leak size: 200000 items
+2025-11-23 05:34:52,240 INFO 127.0.0.1 - - [23/Nov/2025 05:34:52] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:34:52,270 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:34:52,271 INFO 127.0.0.1 - - [23/Nov/2025 05:34:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:52,528 INFO Request received on /leak endpoint
+2025-11-23 05:37:52,537 WARNING Memory leak size: 400000 items
+2025-11-23 05:37:52,537 INFO 127.0.0.1 - - [23/Nov/2025 05:37:52] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:52,546 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:52,547 INFO 127.0.0.1 - - [23/Nov/2025 05:37:52] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:53,335 INFO Request received on /leak endpoint
+2025-11-23 05:37:53,342 WARNING Memory leak size: 600000 items
+2025-11-23 05:37:53,343 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:53,353 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:53,354 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:53,587 INFO Request received on /leak endpoint
+2025-11-23 05:37:53,594 WARNING Memory leak size: 800000 items
+2025-11-23 05:37:53,594 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:53,603 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:53,604 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:53,811 INFO Request received on /leak endpoint
+2025-11-23 05:37:53,818 WARNING Memory leak size: 1000000 items
+2025-11-23 05:37:53,818 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:53,830 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:53,830 INFO 127.0.0.1 - - [23/Nov/2025 05:37:53] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:54,044 INFO Request received on /leak endpoint
+2025-11-23 05:37:54,050 WARNING Memory leak size: 1200000 items
+2025-11-23 05:37:54,051 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:54,062 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:54,063 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:54,267 INFO Request received on /leak endpoint
+2025-11-23 05:37:54,273 WARNING Memory leak size: 1400000 items
+2025-11-23 05:37:54,273 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:54,283 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:54,284 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:54,467 INFO Request received on /leak endpoint
+2025-11-23 05:37:54,473 WARNING Memory leak size: 1600000 items
+2025-11-23 05:37:54,473 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:54,484 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:54,485 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:37:54,812 INFO Request received on /leak endpoint
+2025-11-23 05:37:54,819 WARNING Memory leak size: 1800000 items
+2025-11-23 05:37:54,819 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "GET /leak HTTP/1.1" 200 -
+2025-11-23 05:37:54,831 ERROR Unhandled exception occurred
+Traceback (most recent call last):
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 891, in dispatch_request
+    self.raise_routing_exception(req)
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/app.py", line 500, in raise_routing_exception
+    raise request.routing_exception  # type: ignore[misc]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/flask/ctx.py", line 362, in match_request
+    result = self.url_adapter.match(return_rule=True)  # type: ignore
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gokul/Simulated Production Incident & RCA/venv/lib/python3.12/site-packages/werkzeug/routing/map.py", line 629, in match
+    raise NotFound() from None
+werkzeug.exceptions.NotFound: 404 Not Found: The requested URL was not found on the server. If you entered the URL manually please check your spelling and try again.
+2025-11-23 05:37:54,831 INFO 127.0.0.1 - - [23/Nov/2025 05:37:54] "[35m[1mGET /favicon.ico HTTP/1.1[0m" 500 -
+2025-11-23 05:38:09,778 INFO Request received on /leak endpoint
+2025-11-23 05:38:09,785 WARNING Memory leak size: 2000000 items
+2025-11-23 05:38:09,785 INFO 127.0.0.1 - - [23/Nov/2025 05:38:09] "GET /leak HTTP/1.1" 200 -
