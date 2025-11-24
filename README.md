@@ -1,42 +1,99 @@
-Simulated Production Incident – Buggy Flask App
-Objective
+README — Simulated Production Incident Flask App
 
-This project demonstrates how to simulate a production problem, debug it, and create a Root Cause Analysis (RCA).
+Project Purpose
 
-The app is intentionally buggy, causing memory issues to help practice troubleshooting and problem-solving skills.
+This project is a small Flask application created to simulate a production incident.
 
-App Overview
+It contains a memory leak to help practice debugging, monitoring, and Root Cause Analysis (RCA).
 
-The app runs locally using Flask.
+App Features
 
-There are two main features:
+An endpoint /leak that deliberately consumes memory on each request.
 
-A normal endpoint to check that the app is running.
+A health check endpoint / that returns a simple "App is running normally" message.
 
-A “leak” endpoint that simulates a memory leak, causing the app to consume more memory with each request.
+Logs requests and memory usage for analysis.
 
-Simulated Incident
+Requirements
 
-Triggering the “leak” endpoint repeatedly increases memory usage.
+Python 3.12 or compatible version.
 
-Over time, the app slows down and may crash.
+Flask library installed via pip.
 
-Logs record every request and memory growth.
+Optional: memory profiler for detailed memory monitoring.
 
-Steps Taken During Assessment
+Setup Instructions
 
-Reproduce the Issue – Repeatedly accessed the leak endpoint to observe increasing memory usage.
+Clone the repository to your local machine.
 
-Capture Logs – Monitored the log file to record memory growth and warnings.
+Navigate to the project folder.
 
-Analyze Root Cause – Identified that a global list keeps growing with every request, never freeing memory.
+Create a Python virtual environment.
 
-Propose Fix – Suggested removing or limiting memory-intensive code and avoiding storing large data globally.
+Activate the virtual environment.
 
-Learning Outcome
+Install dependencies using pip.
 
-Practice identifying and debugging a production issue.
+Run the application using Python.
 
-Understand how memory leaks occur and impact an application.
+How to Run the App
 
-Learn to document findings clearly in a Root Cause Analysis.
+Start the Flask app.
+
+Visit http://127.0.0.1:5000/ for the health check.
+
+Visit http://127.0.0.1:5000/leak to trigger the memory leak.
+
+Steps to Reproduce the Incident
+
+Start the Flask app.
+
+Access the /leak endpoint multiple times via browser or curl.
+
+Observe memory usage increasing using a system monitor or command-line tools.
+
+Optionally, repeat requests until the app slows down or crashes.
+
+Root Cause
+
+The /leak endpoint appends large objects to a global list for every request.
+
+The list is never cleared, causing unbounded memory growth.
+
+This eventually leads to application slowdown or system memory exhaustion.
+
+Proposed Fix
+
+Remove or limit the global memory allocation.
+
+Add proper error handling for real exceptions (like invalid input or database timeouts).
+
+Avoid keeping large objects in global variables.
+
+Optionally, clear memory after each request or use bounded storage.
+
+Preventive Measures
+
+Monitor memory usage using tools like top, htop, or Prometheus/Grafana.
+
+Avoid using debug mode in production.
+
+Use automated tests and stress tests before deploying new features.
+
+Limit global mutable state to prevent similar memory leaks.
+
+Project Structure
+
+app.py → Main Flask application.
+
+requirements.txt → List of Python dependencies.
+
+.gitignore → Files and folders excluded from Git.
+
+README.md → Project description and instructions.
+
+Important Notes
+
+This project is for learning and simulation purposes only.
+
+The /leak endpoint should never be used in a production environment.
